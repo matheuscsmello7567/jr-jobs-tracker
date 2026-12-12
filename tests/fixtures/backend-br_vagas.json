@@ -1,0 +1,382 @@
+[
+  {
+    "number": 12509,
+    "title": "[São Paulo - Híbrido] Forward Deployed Engineer · Python & AI Agents na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12509",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "AWS"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Híbrido"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "FastAPI"
+      },
+      {
+        "name": "LangChain"
+      }
+    ],
+    "created_at": "2026-12-09T18:59:29Z",
+    "state": "open"
+  },
+  {
+    "number": 12508,
+    "title": "[Remoto] Estágio em Engenharia de IA · Python na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12508",
+    "labels": [
+      {
+        "name": "Estagiário"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Contrato"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "FastAPI"
+      },
+      {
+        "name": "LangChain"
+      }
+    ],
+    "created_at": "2026-12-09T18:59:28Z",
+    "state": "open"
+  },
+  {
+    "number": 12507,
+    "title": "[Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12507",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Júnior"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Híbrido"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "FastAPI"
+      },
+      {
+        "name": "LangChain"
+      }
+    ],
+    "created_at": "2026-12-09T18:59:26Z",
+    "state": "open"
+  },
+  {
+    "number": 12493,
+    "title": "[Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital",
+    "html_url": "https://github.com/backend-br/vagas/issues/12493",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Júnior"
+      },
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Linux"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "CI/CD"
+      },
+      {
+        "name": "Contrato"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "FastAPI"
+      }
+    ],
+    "created_at": "2026-11-07T20:58:13Z",
+    "state": "open"
+  },
+  {
+    "number": 12460,
+    "title": "[Belo Horizonte ou São Paulo, Brasil] Early Career Software Engineer, People with Disabilities na Google",
+    "html_url": "https://github.com/backend-br/vagas/issues/12460",
+    "labels": [
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "C++"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "formato-sugerido"
+      }
+    ],
+    "created_at": "2026-10-14T20:44:39Z",
+    "state": "open"
+  },
+  {
+    "number": 12444,
+    "title": "[Remoto] Dev java junior - DB1",
+    "html_url": "https://github.com/backend-br/vagas/issues/12444",
+    "labels": [
+      {
+        "name": "CLT"
+      },
+      {
+        "name": "Júnior"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "MongoDB"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "RabbitMQ"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Kubernetes"
+      },
+      {
+        "name": "Apache Kafka"
+      },
+      {
+        "name": "CI/CD"
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "formato-sugerido"
+      },
+      {
+        "name": "Redis"
+      },
+      {
+        "name": "Spring"
+      }
+    ],
+    "created_at": "2026-10-13T19:51:25Z",
+    "state": "open"
+  },
+  {
+    "number": 12292,
+    "title": "[Remoto] Developer ASP.NET/C# Junior/Pleno - Dimensa",
+    "html_url": "https://github.com/backend-br/vagas/issues/12292",
+    "labels": [
+      {
+        "name": "CLT"
+      },
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": ".NET"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "ASP"
+      },
+      {
+        "name": "C#"
+      },
+      {
+        "name": "SQL Server"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "formato-sugerido"
+      }
+    ],
+    "created_at": "2026-06-23T19:07:13Z",
+    "state": "open"
+  },
+  {
+    "number": 12150,
+    "title": "[Remoto] Senior Back-end developer Java - Botcity",
+    "html_url": "https://github.com/backend-br/vagas/issues/12150",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Sênior"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "AWS"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Kubernetes"
+      },
+      {
+        "name": "CI/CD"
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "formato-sugerido"
+      },
+      {
+        "name": "Spring"
+      }
+    ],
+    "created_at": "2026-01-02T13:02:32Z",
+    "state": "open"
+  },
+  {
+    "number": 11027,
+    "title": "[PT-BR] - Regras para divulgação de vagas.",
+    "html_url": "https://github.com/backend-br/vagas/issues/11027",
+    "labels": [],
+    "created_at": "2023-07-08T14:07:46Z",
+    "state": "open"
+  }
+]

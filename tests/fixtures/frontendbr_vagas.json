@@ -1,0 +1,58 @@
+[
+  {
+    "number": 8580,
+    "title": "[Nova Lima, Brasil] Full Cycle Developer (Júnior) na Coodesh",
+    "html_url": "https://github.com/frontendbr/vagas/issues/8580",
+    "labels": [
+      {
+        "name": "Júnior"
+      },
+      {
+        "name": "CLT"
+      },
+      {
+        "name": "Alocado"
+      }
+    ],
+    "created_at": "2026-12-04T13:33:46Z",
+    "state": "open"
+  },
+  {
+    "number": 8577,
+    "title": "[Remoto] Angular Front-End Developer Pleno na DataBite",
+    "html_url": "https://github.com/frontendbr/vagas/issues/8577",
+    "labels": [
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Remoto"
+      }
+    ],
+    "created_at": "2026-11-28T22:20:02Z",
+    "state": "open"
+  },
+  {
+    "number": 8571,
+    "title": "[Remoto] It Jobs (Strider/ Micro 1)",
+    "html_url": "https://github.com/frontendbr/vagas/issues/8571",
+    "labels": [
+      {
+        "name": "Remoto"
+      }
+    ],
+    "created_at": "2026-10-19T16:48:53Z",
+    "state": "open"
+  },
+  {
+    "number": 8563,
+    "title": "[Remoto] Back-end Engineer. Net (USD)",
+    "html_url": "https://github.com/frontendbr/vagas/issues/8563",
+    "labels": [],
+    "created_at": "2026-09-17T18:59:30Z",
+    "state": "open"
+  }
+]
