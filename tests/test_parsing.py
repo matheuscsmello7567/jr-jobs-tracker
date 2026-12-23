@@ -58,10 +58,15 @@ def test_drops_pull_requests() -> None:
     assert not any(issue.title.startswith("chore(deps)") for issue in issues)
 
 
-@pytest.mark.parametrize("fixture", ["empty.json", "only_pull_requests.json"])
-def test_zero_issues_means_the_source_changed(fixture: str) -> None:
+def test_empty_response_means_the_source_changed() -> None:
     with pytest.raises(SourceChangedError, match="nenhuma issue"):
-        parse_issues(load_fixture(fixture))
+        parse_issues(load_fixture("empty.json"))
+
+
+def test_board_with_only_pull_requests_has_no_opening() -> None:
+    # 2026-12-23: soujava/vagas-java had 14 open items, all pull requests, and the
+    # error it raised stopped the two boards that did have openings.
+    assert parse_issues(load_fixture("only_pull_requests.json")) == []
 
 
 @pytest.mark.parametrize(

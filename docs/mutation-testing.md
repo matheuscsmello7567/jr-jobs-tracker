@@ -15,7 +15,7 @@ Run on 2026-12-12 against 184 tests. 17 of 18 mutations were killed at first; M1
 | M4  | dedup keeps the last row, losing the earliest `first_seen`  | `store/csv_store.py`         | `test_csv_store.py::test_same_first_seen_keeps_the_first_occurrence` |
 | M4b | dedup keeps the first row regardless of `first_seen`        | `store/csv_store.py`         | `test_csv_store.py::test_duplicate_key_keeps_the_earliest_first_seen` |
 | M17 | pipeline re-adds openings already in the history            | `pipeline.py`                | `test_pipeline.py::test_merges_every_source_and_reports_new_openings`, `test_cli.py::test_second_run_adds_nothing` |
-| M5  | "source returned zero issues" guard removed                 | `parsing/github_issues.py`   | `test_parsing.py::test_zero_issues_means_the_source_changed`       |
+| M5  | "source returned an empty response" guard removed               | `parsing/github_issues.py`   | `test_parsing.py::test_empty_response_means_the_source_changed`       |
 | M6  | pull requests accepted as issues                            | `parsing/github_issues.py`   | `test_parsing.py::test_drops_pull_requests`                        |
 | M7  | e-mail redaction removed                                    | `classify.py`                | `test_classify.py::test_redact_removes_personal_contacts`, `test_sources.py::test_redacts_contacts_in_titles` |
 | M8  | phone redaction removed                                     | `classify.py`                | `test_classify.py::test_redact_removes_personal_contacts`          |

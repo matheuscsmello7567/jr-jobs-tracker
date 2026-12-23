@@ -1,7 +1,7 @@
 """GitHub "list repository issues" JSON -> validated issues.
 
 This is the only module that knows the shape of the API response. Anything unexpected
-(missing field, wrong type, zero issues) raises SourceChangedError instead of guessing.
+(missing field, wrong type, empty response) raises SourceChangedError instead of guessing.
 """
 
 from collections.abc import Mapping
@@ -23,16 +23,16 @@ class Issue:
 
 
 def parse_issues(payload: object) -> list[Issue]:
-    """Validate every item, drop pull requests, and refuse an empty result.
+    """Validate every item, drop pull requests, and refuse an empty response.
 
-    The job boards always have open issues, so zero means something changed upstream.
+    An empty response means something changed upstream. A board whose open items are all
+    pull requests is valid: it just has no opening today, and must not stop the others.
     """
     if not isinstance(payload, list):
         raise SourceChangedError(f"esperava uma lista de issues, veio {type(payload).__name__}")
-    issues = [_parse_item(item) for item in payload if not _is_pull_request(item)]
-    if not issues:
+    if not payload:
         raise SourceChangedError("a fonte devolveu nenhuma issue aberta")
-    return issues
+    return [_parse_item(item) for item in payload if not _is_pull_request(item)]
 
 
 def _is_pull_request(item: object) -> bool:
